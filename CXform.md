@@ -1,4 +1,4 @@
-base class for all transformations
+base class for all transformations: substitution ,exploration, and implementation
 
 ## xform id 列表
 
