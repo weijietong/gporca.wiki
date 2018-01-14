@@ -1,5 +1,10 @@
 base class for all transformations: substitution ,exploration, and implementation
 
+## 重要成员
+
+* CExpression *m_pexpr;
+pattern
+
 ## xform id 列表
 
 ```  
