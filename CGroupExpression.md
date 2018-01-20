@@ -1,3 +1,6 @@
+Expression representation inside Memo structure
+
+
 ## 重要属性
 
 ```
