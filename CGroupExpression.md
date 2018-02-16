@@ -1,6 +1,5 @@
-Expression representation inside Memo structure
-
-
+Equivalent of CExpression inside Memo structure,Expression representation inside Memo structure
+	
 ## 重要属性
 
 ```
